@@ -1,0 +1,471 @@
+# walon grammar data (rifondou spelling). Tab-separated. Lines starting with # are comments.
+# Sources: rifondou tables (Wiktionary "tchanter"; Li Rantoele, Sicole di Bive: "fini"),
+# L. Léonard, One saye di creûjète di nosse patwès (1952, Namur) — paradigms converted to rifondou.
+# L. Hendschel, Li Croejhete Walone: contribution à une grammaire de la langue wallonne (2001, GNU FDL;
+#   online edition "Grammaire wallonne en ligne", croejhete.walon.org):
+#   reference endings (imperfect/conditional -ins -int, -î verbs -îve), subjunctive (1sg forms of
+#   irregular verbs: seuye, åye, våye, fwaixhe, pôye, sepe, voeye, vénxhe ...), passé simple of esse/aveur.
+# Forms marked in notes as approximate should be checked by a Walloon speaker.
+#
+# VERB  lemma  english-base  class  present(6)  imperfect(6)  future(6)  conditional(6)  past-participle  gerund
+#   optional extra columns: subjunctive(6)  passé-simple(6)
+#   class: er | î | i | e | irr     (regular classes may leave the tables empty: they are generated)
+#   persons: dji, ti, i/ele, nos, vos, i(pl)
+VERB	esse	be	irr	so,es,est,estans,estoz,sont	esteu,esteus,esteut,estins|esténs,estîz,estint|estént	serè,serès,serè,serans,seroz,seront	sereu,sereus,sereut,serins|seréns,serîz,serint|serént	stî|sti	estant	seuye,seuyes,seuye,seuyanxhe,seuyoxhe,seuyèxhe	esta,estas,esta,estîs,estîz,estît
+VERB	aveur	have	irr	a,as,a,avans,avoz,ont	aveu,aveus,aveut,avins|avéns,avîz,avint|avént	årè,årès,årè,årans,åroz,åront	åreu,åreus,åreut,årins|åréns,årîz,årint|årént	yeu|avu	avant	åye,åyes,åye,åyanxhe,åyoxhe,åyèxhe	ava,avas,ava,avîs,avîz,avît
+VERB	awè	have	irr	a,as,a,avans,avoz,ont	aveu,aveus,aveut,avins|avéns,avîz,avint|avént	årè,årès,årè,årans,åroz,åront	åreu,åreus,åreut,årins|åréns,årîz,årint|årént	yeu|avu	avant	åye,åyes,åye,åyanxhe,åyoxhe,åyèxhe	ava,avas,ava,avîs,avîz,avît
+VERB	aler	go	irr	va,vas,va,alans,alez,vont	aléve,aléves,aléve,alins|aléns,alîz,alint|alént	irè,irès,irè,irans,iroz,iront	ireu,ireus,ireut,irins|iréns,irîz,irint|irént	stî	alant	våye,våyes,våye,våyanxhe,våyoxhe,våyèxhe
+VERB	fé	do	irr	fwai,fwais,fwait,fjhans,fjhoz,fjhèt	fjheu,fjheus,fjheut,fjhins|fjhéns,fjhîz,fjhint|fjhént	frè,frès,frè,frans,froz,front	freu,freus,freut,frins|fréns,frîz,frint|frént	fwait	fjhant	fwaixhe,fwaixhes,fwaixhe,fwaixhanxhe,fwaixhoxhe,fwaixhèxhe
+VERB	dire	say	irr	di,dis,dit,djhans,djhoz,djhèt	djheu,djheus,djheut,djhins|djhéns,djhîz,djhint|djhént	dirè,dirès,dirè,dirans,diroz,diront	direu,direus,direut,dirins|diréns,dirîz,dirint|dirént	dit	djhant	dîxhe,dîxhes,dîxhe,dîxhanxhe,dîxhoxhe,dîxhèxhe
+VERB	vey	see	irr	voe,voes,voet,veyans,veyoz|voeyoz,voeyèt	veyeu,veyeus,veyeut,veyins|veyéns,veyîz,veyint|veyént	veyrè,veyrès,veyrè,veyrans,veyroz,veyront	veyreu,veyreus,veyreut,veyrins|veyréns,veyrîz,veyrint|veyrént	veyou|voeyou	veyant	voeye,voeyes,voeye,voeyanxhe,voeyoxhe,voeyèxhe
+VERB	vir	see	irr	voe,voes,voet,veyans,veyoz|voeyoz,voeyèt	veyeu,veyeus,veyeut,veyins|veyéns,veyîz,veyint|veyént	veyrè,veyrès,veyrè,veyrans,veyroz,veyront	veyreu,veyreus,veyreut,veyrins|veyréns,veyrîz,veyrint|veyrént	veyou|voeyou	veyant	voeye,voeyes,voeye,voeyanxhe,voeyoxhe,voeyèxhe
+VERB	poleur	can	irr	pou,pous,pout,polans,ploz|poloz,polèt	poleu,poleus,poleut,polins|poléns,polîz,polint|polént	pôrè|porè,pôrès|porès,pôrè|porè,pôrans|porans,pôroz|poroz,pôront|poront	pôreu|poreu,pôreus|poreus,pôreut|poreut,pôrins|porins|pôréns|poréns,pôrîz|porîz,pôrint|porint|pôrént|porént	polou|peu	polant	pôye,pôyes,pôye,pôyanxhe,pôyoxhe,pôyèxhe
+VERB	voleur	want	irr	vou,vous,vout,volans,voloz|vloz,volèt	voleu,voleus,voleut,volins|voléns,volîz,volint|volént	vôrè,vôrès,vôrè,vôrans,vôroz,vôront	vôreu,vôreus,vôreut,vôrins|vôréns,vôrîz,vôrint|vôrént	volou|volu	volant	vôye,vôyes,vôye,vôyanxhe,vôyoxhe,vôyèxhe
+VERB	sawè	know	irr	sai,sais,sait,savans,savoz,savèt	saveu,saveus,saveut,savins|savéns,savîz,savint|savént	sårè,sårès,sårè,sårans,såroz,såront	såreu,såreus,såreut,sårins|såréns,sårîz,sårint|sårént	savou|sepou	savant	sepe,sepes,sepe,sepanxhe,sepoxhe,sepèxhe
+VERB	saveur	know	irr	sai,sais,sait,savans,savoz,savèt	saveu,saveus,saveut,savins|savéns,savîz,savint|savént	sårè,sårès,sårè,sårans,såroz,såront	såreu,såreus,såreut,sårins|såréns,sårîz,sårint|sårént	savou|sepou	savant	sepe,sepes,sepe,sepanxhe,sepoxhe,sepèxhe
+VERB	prinde	take	irr	prind,prinds,prind,prindans,prindoz,prindèt	prindeu,prindeus,prindeut,prindins|prindéns,prindîz,prindint|prindént	prindrè,prindrès,prindrè,prindrans,prindroz,prindront	prindreu,prindreus,prindreut,prindrins|prindréns,prindrîz,prindrint|prindrént	pris|prins	prindant	prinxhe,prinxhes,prinxhe,prinxhanxhe,prinxhoxhe,prinxhèxhe
+VERB	comprinde	understand	irr	comprind,comprinds,comprind,comprindans,comprindoz,comprindèt	comprindeu,comprindeus,comprindeut,comprindins|comprindéns,comprindîz,comprindint|comprindént	comprindrè,comprindrès,comprindrè,comprindrans,comprindroz,comprindront	comprindreu,comprindreus,comprindreut,comprindrins|comprindréns,comprindrîz,comprindrint|comprindrént	compris|comprins	comprindant	comprinxhe,comprinxhes,comprinxhe,comprinxhanxhe,comprinxhoxhe,comprinxhèxhe
+VERB	vini	come	irr	vén,vins,vént,vnans,vnoz,vnèt	vneu,vneus,vneut,vnins|vnéns,vnîz,vnint|vnént	vénrè,vénrès,vénrè,vénrans,vénroz,vénront	vénreu,vénreus,vénreut,vénrins|vénréns,vénrîz,vénrint|vénrént	vnou	vnant	vénxhe,vénxhes,vénxhe,vénxhanxhe,vénxhoxhe,vénxhèxhe
+VERB	rivni	come back	irr	rivén,rivins,rivént,rivnans,rivnoz,rivnèt	rivneu,rivneus,rivneut,rivnins|rivnéns,rivnîz,rivnint|rivnént	rivénrè,rivénrès,rivénrè,rivénrans,rivénroz,rivénront	rivénreu,rivénreus,rivénreut,rivénrins|rivénréns,rivénrîz,rivénrint|rivénrént	rivnou	rivnant	rivénxhe,rivénxhes,rivénxhe,rivénxhanxhe,rivénxhoxhe,rivénxhèxhe
+VERB	mete	put	irr	met|mete,mets|metes,met|mete,metans,metoz,metèt	meteu,meteus,meteut,metins|meténs,metîz,metint|metént	metrè,metrès,metrè,metrans,metroz,metront	metreu,metreus,metreut,metrins|metréns,metrîz,metrint|metrént	metou	metant	mete,metes,mete,metanxhe,metoxhe,metèxhe
+VERB	boere	drink	irr	boe,boes,boet,boevans,boevoz,boevèt	boeveu,boeveus,boeveut,boevins|boevéns,boevîz,boevint|boevént	boerè,boerès,boerè,boerans,boeroz,boeront	boereu,boereus,boereut,boerins|boeréns,boerîz,boerint|boerént	bu|boevou	boevant	boeve,boeves,boeve,boevanxhe,boevoxhe,boevèxhe
+VERB	scrire	write	irr	scri,scris,scrit,scrijhans,scrijhoz,scrijhèt	scrijheu,scrijheus,scrijheut,scrijhins|scrijhéns,scrijhîz,scrijhint|scrijhént	scrirè,scrirès,scrirè,scrirans,scriroz,scriront	scrireu,scrireus,scrireut,scririns|scriréns,scrirîz,scrirint|scrirént	scrît	scrijhant	scrijhe,scrijhes,scrijhe,scrijhanxhe,scrijhoxhe,scrijhèxhe
+VERB	lére	read	irr	lé,lés,lét,lijhans,lijhoz,lijhèt	lijheu,lijheus,lijheut,lijhins|lijhéns,lijhîz,lijhint|lijhént	lérè,lérès,lérè,lérans,léroz,léront	léreu,léreus,léreut,lérins|léréns,lérîz,lérint|lérént	lé|léjhou	lijhant	léxhe,léxhes,léxhe,léxhanxhe,léxhoxhe,léxhèxhe
+VERB	doirmi	sleep	irr	doime,doimes,doime,doirmans,doirmoz,doirmèt	doirmeu,doirmeus,doirmeut,doirmins|doirméns,doirmîz,doirmint|doirmént	doirmrè,doirmrès,doirmrè,doirmrans,doirmroz,doirmront	doirmreu,doirmreus,doirmreut,doirmrins|doirmréns,doirmrîz,doirmrint|doirmrént	doirmou	doirmant	doime,doimes,doime,doimanxhe,doimoxhe,doimèxhe
+VERB	kinoxhe	know	irr	kinoxhe,kinoxhes,kinoxhe,kinoxhans,kinoxhoz,kinoxhèt	kinoxheu,kinoxheus,kinoxheut,kinoxhins|kinoxhéns,kinoxhîz,kinoxhint|kinoxhént	kinoxhrè,kinoxhrès,kinoxhrè,kinoxhrans,kinoxhroz,kinoxhront	kinoxhreu,kinoxhreus,kinoxhreut,kinoxhrins|kinoxhréns,kinoxhrîz,kinoxhrint|kinoxhrént	kinoxhou	kinoxhant	kinoxhe,kinoxhes,kinoxhe,kinoxhanxhe,kinoxhoxhe,kinoxhèxhe
+VERB	mori	die	irr	moûr,moûrs,moûrt,morans,moroz,morèt|moûrnut	moreu,moreus,moreut,morins|moréns,morîz,morint|morént	moûrrè,moûrrès,moûrrè,moûrrans,moûrroz,moûrront	moûrreu,moûrreus,moûrreut,moûrrins|moûrréns,moûrrîz,moûrrint|moûrrént	morou|moru	morant	moûre,moûres,moûre,moûranxhe,moûroxhe,moûrèxhe
+VERB	dimani	stay	irr	dimeure,dimeures,dimeure,dimanans,dimanoz,dimanèt	dimaneu,dimaneus,dimaneut,dimanins|dimanéns,dimanîz,dimanint|dimanént	dimanrè,dimanrès,dimanrè,dimanrans,dimanroz,dimanront	dimanreu,dimanreus,dimanreut,dimanrins|dimanréns,dimanrîz,dimanrint|dimanrént	dimanou	dimanant
+VERB	diner	give	irr	dene,denes,dene,dnans|dinans,dinez|dnez,denèt	dnéve|dinéve,dnéves|dinéves,dnéve|dinéve,dnins|dinins,dnîz|dinîz,dnint|dinint	denrè,denrès,denrè,denrans,denroz,denront	denreu,denreus,denreut,denrins,denrîz,denrint	diné|dné	dinant	dene,denes,dene,dnanxhe,dnoxhe,dnèxhe
+VERB	drovi	open	irr	drouve,drouves,drouve,drovans,drovoz,drovèt	droveu,droveus,droveut,drovins,drovîz,drovint	drouvrè,drouvrès,drouvrè,drouvrans,drouvroz,drouvront	drouvreu,drouvreus,drouvreut,drouvrins,drouvrîz,drouvrint	drovou|drovu	drovant	drouve,drouves,drouve,drovanxhe,drovoxhe,drovèxhe
+#
+# FUNC  walloon  english  role       (Walloon -> English; role: subj1..subj6, obj, neg, art, prep, conj, adv, det, q)
+FUNC	dji	I	subj1
+FUNC	dj'	I	subj1
+FUNC	ti	you	subj2
+FUNC	t'	you	subj2
+FUNC	i	he	subj3
+FUNC	il	he	subj3
+FUNC	ele	she	subj3f
+FUNC	elle	she	subj3f
+FUNC	el	she	subj3f
+FUNC	nos	we	subj4
+FUNC	vos	you	subj5
+FUNC	vs	you	obj5
+FUNC	on	one	subj3o
+FUNC	m'	me	obj1
+FUNC	mi	me	obj1
+FUNC	nn'	of it	obj
+FUNC	lyi	him	obj3i
+FUNC	les	them	obj6
+FUNC	l'	it	obj3
+FUNC	n'	not	neg
+FUNC	nén	not	neg2
+FUNC	nin	not	neg2
+FUNC	pus	no longer	neg2
+FUNC	måy	never	neg2
+FUNC	rén	nothing	neg2
+FUNC	li	the	art
+FUNC	do	of the	art
+FUNC	del	of the	art
+FUNC	des	some	art
+FUNC	å	to the	art
+FUNC	al	to the	art
+FUNC	ås	to the	art
+FUNC	ene	a	art
+FUNC	a	to	prep
+FUNC	di	of	prep
+FUNC	d'	of	prep
+FUNC	dins	in	prep
+FUNC	e	in	prep
+FUNC	avou	with	prep
+FUNC	po	for	prep
+FUNC	so	on	prep
+FUNC	sins	without	prep
+FUNC	dizo	under	prep
+FUNC	et	and	conj
+FUNC	mins	but	conj
+FUNC	paski	because	conj
+FUNC	si	if	conj
+FUNC	cwand	when	conj
+FUNC	ki	that	conj
+FUNC	k'	that	conj
+FUNC	mi	my	det1
+FUNC	ti	your	det2
+FUNC	si	his	det3
+FUNC	nosse	our	det4
+FUNC	vosse	your	det5
+FUNC	leu	their	det6
+FUNC	mes	my	det1
+FUNC	tes	your	det2
+FUNC	ses	his	det3
+FUNC	leus	their	det6
+FUNC	ci	this	det
+FUNC	cist	this	det
+FUNC	cisse	this	det
+FUNC	ces	these	det
+FUNC	voltî	gladly	adv
+FUNC	todi	always	adv
+FUNC	co	again	adv
+FUNC	ossu	also	adv
+FUNC	asteure	now	adv
+FUNC	ouy	today	adv
+FUNC	dimwin	tomorrow	adv
+FUNC	bén	well	adv
+FUNC	bråmint	a lot	adv
+FUNC	chal	here	adv
+FUNC	wice	where	q
+FUNC	cwè	what	q
+FUNC	comint	how	q
+FUNC	poccwè	why	q
+FUNC	pocwè	why	q
+#
+# ENFUNC  english  walloon      (English -> Walloon, used by the generator; articles and pronouns are handled in code)
+ENFUNC	and	et
+ENFUNC	but	mins
+ENFUNC	or	u
+ENFUNC	because	paski
+ENFUNC	if	si
+ENFUNC	when	cwand
+ENFUNC	that	ki
+ENFUNC	in	dins
+ENFUNC	into	dins
+ENFUNC	with	avou
+ENFUNC	without	sins
+ENFUNC	for	po
+ENFUNC	on	so
+ENFUNC	under	dizo
+ENFUNC	near	dilé
+ENFUNC	after	après
+ENFUNC	before	divant
+ENFUNC	very	foirt
+ENFUNC	also	ossu
+ENFUNC	too	ossu
+ENFUNC	here	chal
+ENFUNC	there	la
+ENFUNC	now	asteure
+ENFUNC	today	ouy
+ENFUNC	tomorrow	dimwin
+ENFUNC	yesterday	ayir
+ENFUNC	always	todi
+ENFUNC	again	co
+ENFUNC	well	bén
+ENFUNC	much	bråmint
+ENFUNC	lot	bråmint
+ENFUNC	gladly	voltî
+ENFUNC	yes	oyi
+ENFUNC	no	nonna
+ENFUNC	please	s' i vs plait
+ENFUNC	where	wice
+ENFUNC	what	cwè
+ENFUNC	how	comint
+ENFUNC	why	pocwè
+ENFUNC	who	kî
+#
+# IDIOM  walloon-verb-lemma + words  english       (from Léonard's "locutions verbales", converted to rifondou)
+IDIOM	vey voltî	love
+IDIOM	vir voltî	love
+IDIOM	awè fwin	be hungry
+IDIOM	aveur fwin	be hungry
+IDIOM	awè soe	be thirsty
+IDIOM	aveur soe	be thirsty
+IDIOM	awè peu	be afraid
+IDIOM	aveur peu	be afraid
+IDIOM	awè må	be in pain
+IDIOM	aveur må	be in pain
+IDIOM	awè frèd	be cold
+IDIOM	aveur frèd	be cold
+IDIOM	awè tchôd	be hot
+IDIOM	aveur tchôd	be hot
+IDIOM	awè dandjî	need
+IDIOM	aveur dandjî	need
+IDIOM	awè l' air	seem
+IDIOM	diner on côp d' mwin	help
+IDIOM	fé ene saqwè	do something
+IDIOM	fé bea	be fine weather
+IDIOM	fé tchôd	be hot weather
+IDIOM	fé frèd	be cold weather
+IDIOM	fé noer	be dark
+IDIOM	dire bondjoû	say hello
+IDIOM	prinde plaijhi	enjoy oneself
+IDIOM	prinde pårt	take part
+IDIOM	vini å monde	be born
+IDIOM	piede coradje	lose heart
+IDIOM	piede li tiesse	panic
+IDIOM	mete li tåve	lay the table
+IDIOM	mete li feu	light the fire
+IDIOM	vey clér	see clearly
+IDIOM	vey dobe	be drunk
+IDIOM	pinser må	think badly
+IDIOM	esse tchén	be stingy
+IDIOM	esse so pîds	be back on one's feet
+#
+# ENIRR  past  past-participle  base      (English irregular verbs, for both directions)
+ENIRR	died	died	die
+ENIRR	was	been	be
+ENIRR	were	been	be
+ENIRR	had	had	have
+ENIRR	went	gone	go
+ENIRR	did	done	do
+ENIRR	made	made	make
+ENIRR	said	said	say
+ENIRR	saw	seen	see
+ENIRR	could	been able	can
+ENIRR	wanted	wanted	want
+ENIRR	knew	known	know
+ENIRR	took	taken	take
+ENIRR	came	come	come
+ENIRR	put	put	put
+ENIRR	ate	eaten	eat
+ENIRR	drank	drunk	drink
+ENIRR	slept	slept	sleep
+ENIRR	spoke	spoken	speak
+ENIRR	gave	given	give
+ENIRR	found	found	find
+ENIRR	sold	sold	sell
+ENIRR	read	read	read
+ENIRR	wrote	written	write
+ENIRR	left	left	leave
+ENIRR	thought	thought	think
+ENIRR	got	got	get
+ENIRR	told	told	tell
+ENIRR	understood	understood	understand
+ENIRR	brought	brought	bring
+ENIRR	bought	bought	buy
+ENIRR	sang	sung	sing
+ENIRR	ran	run	run
+ENIRR	sat	sat	sit
+ENIRR	stood	stood	stand
+ENIRR	fell	fallen	fall
+ENIRR	held	held	hold
+ENIRR	kept	kept	keep
+ENIRR	lost	lost	lose
+ENIRR	met	met	meet
+ENIRR	paid	paid	pay
+ENIRR	sent	sent	send
+ENIRR	spent	spent	spend
+ENIRR	heard	heard	hear
+ENIRR	felt	felt	feel
+ENIRR	became	become	become
+ENIRR	began	begun	begin
+ENIRR	broke	broken	break
+ENIRR	built	built	build
+ENIRR	caught	caught	catch
+ENIRR	chose	chosen	choose
+ENIRR	cut	cut	cut
+ENIRR	drove	driven	drive
+ENIRR	flew	flown	fly
+ENIRR	forgot	forgotten	forget
+ENIRR	grew	grown	grow
+ENIRR	hid	hidden	hide
+ENIRR	hit	hit	hit
+ENIRR	knew	known	know
+ENIRR	laid	laid	lay
+ENIRR	led	led	lead
+ENIRR	let	let	let
+ENIRR	lay	lain	lie
+ENIRR	meant	meant	mean
+ENIRR	rode	ridden	ride
+ENIRR	rang	rung	ring
+ENIRR	rose	risen	rise
+ENIRR	sought	sought	seek
+ENIRR	shook	shaken	shake
+ENIRR	shot	shot	shoot
+ENIRR	shut	shut	shut
+ENIRR	swam	swum	swim
+ENIRR	taught	taught	teach
+ENIRR	threw	thrown	throw
+ENIRR	woke	woken	wake
+ENIRR	wore	worn	wear
+ENIRR	won	won	win
+ENIRR	fought	fought	fight
+ENIRR	fed	fed	feed
+ENIRR	dug	dug	dig
+ENIRR	drew	drawn	draw
+ENIRR	blew	blown	blow
+ENIRR	bit	bitten	bite
+ENIRR	froze	frozen	freeze
+ENIRR	hung	hung	hang
+ENIRR	slid	slid	slide
+ENIRR	spat	spat	spit
+ENIRR	stole	stolen	steal
+ENIRR	struck	struck	strike
+ENIRR	swore	sworn	swear
+ENIRR	tore	torn	tear
+ENIRR	wept	wept	weep
+ENIRR	bore	born	bear
+ENIRR	lit	lit	light
+ENIRR	became	become	become
+
+# English irregular verbs added in 1.4
+ENIRR	stuck	stuck	stick
+ENIRR	sprang	sprung	spring
+ENIRR	bent	bent	bend
+ENIRR	crept	crept	creep
+ENIRR	swept	swept	sweep
+ENIRR	fled	fled	flee
+ENIRR	sank	sunk	sink
+ENIRR	shone	shone	shine
+ENIRR	burst	burst	burst
+ENIRR	spread	spread	spread
+ENIRR	cost	cost	cost
+ENIRR	hurt	hurt	hurt
+ENIRR	set	set	set
+ENIRR	beat	beaten	beat
+ENIRR	bled	bled	bleed
+ENIRR	clung	clung	cling
+ENIRR	dealt	dealt	deal
+ENIRR	dreamt	dreamt	dream
+ENIRR	flung	flung	fling
+ENIRR	knelt	knelt	kneel
+ENIRR	lent	lent	lend
+ENIRR	swung	swung	swing
+ENIRR	wound	wound	wind
+ENIRR	forgave	forgiven	forgive
+ENIRR	overcame	overcome	overcome
+ENIRR	stank	stunk	stink
+ENIRR	sewed	sewn	sew
+ENIRR	spun	spun	spin
+ENIRR	split	split	split
+ENIRR	upset	upset	upset
+ENIRR	withdrew	withdrawn	withdraw
+ENIRR	undid	undone	undo
+
+# ENVERB  english-verb(phrase)  walloon-infinitive
+#   Verb choices learned from the parallel text (Le jour où Monsieur est revenu / Li djoû k' Monsieu
+#   a rivnou): for each English verb, the Walloon verb the translator used most (see README, 1.4).
+#   A leading "si " / "s' " marks a reflexive verb (si lever: dji m' lieve, i s' lieve).
+ENVERB	look	waitî
+ENVERB	look at	loukî
+ENVERB	wait	ratinde
+ENVERB	wait for	ratinde
+ENVERB	hear	etinde
+ENVERB	think	sondjî
+ENVERB	seem	shonner
+ENVERB	move	bodjî
+ENVERB	carry	poirter
+ENVERB	pull	saetchî
+ENVERB	fall	toumer
+ENVERB	bring	amoenner
+ENVERB	answer	responde
+ENVERB	reply	responde
+ENVERB	show	mostrer
+ENVERB	point	mostrer
+ENVERB	push	tchôkî
+ENVERB	climb	griper
+ENVERB	let	leyî
+ENVERB	follow	shuve
+ENVERB	grow	crexhe
+ENVERB	hide	catchî
+ENVERB	listen	schoûter
+ENVERB	listen to	schoûter
+ENVERB	send	evoyî
+ENVERB	blow	shofler
+ENVERB	hang	pinde
+ENVERB	empty	vudî
+ENVERB	try	sayî
+ENVERB	stop	arester
+ENVERB	burn	broûler
+ENVERB	lose	piede
+ENVERB	walk	roter
+ENVERB	fetch	cweri
+ENVERB	ring	souner
+ENVERB	fill	rimpli
+ENVERB	learn	aprinde
+ENVERB	gather	rashonner
+ENVERB	lean	aspoyî
+ENVERB	roll	rôler
+ENVERB	count	conter
+ENVERB	fly	voler
+ENVERB	turn	tourner
+ENVERB	draw	dessiner
+ENVERB	wear	poirter
+ENVERB	close	serer
+ENVERB	call	lomer
+ENVERB	begin	ataker
+ENVERB	start	ataker
+ENVERB	go out	moussî foû
+ENVERB	go in	moussî
+ENVERB	come in	intrer
+ENVERB	go up	monter
+ENVERB	come up	monter
+ENVERB	go down	dischinde
+ENVERB	come down	dischinde
+ENVERB	go back	raler
+ENVERB	come back	rivni
+ENVERB	get up	si lever
+ENVERB	stand up	si lever
+ENVERB	pick up	ramasser
+ENVERB	give up	rinoncî
+ENVERB	enter	moussî
+ENVERB	open	drovi
+ENVERB	die	mori
+ENVERB	ask	dimander
+ENVERB	pick	ramasser
+ENVERB	clean	ricurer
+ENVERB	throw	taper
+ENVERB	become	divni
+ENVERB	need	aveur mezåjhe di
+ENVERB	get ready	aprester
+ENVERB	get closer	aprepyî
+ENVERB	go on	continouwer
+ENVERB	wake up	si dispierter
+ENVERB	turn round	si ritourner
+ENVERB	turn around	si ritourner
+ENVERB	lie down	si coûtchî
+
+# NAME  english  walloon   (names as the translator spells them; unknown capitalised words are kept)
+NAME	Alex	Zande
+NAME	Alexandre	Aligzande
+NAME	Monsieur	Monsieu
+NAME	Monseigneur	Monsigneur
+NAME	Polaître	Polaisse
+NAME	Magenne	Madjene
+NAME	Marianne	Mayane
+NAME	Bourlouf	Bourlouf
+NAME	Ernote	Ernote
+NAME	Pirlot	Pirlot
+NAME	Brogne	Brogne
+NAME	Duves	Duves
+NAME	Lenne	Lene
+NAME	Leffe	Léfe
+NAME	Manebais	Mânebay
+NAME	Sambre	Sambe
+NAME	Meuse	Mouze
+NAME	Telangile	Telandjîle
+NAME	Adrien	Adrien
+NAME	Fine	Fine
+
+# ENWORD  english  walloon  gender   (words the dictionary lacks, learned from the parallel text:
+#   the Walloon word the translator used where the English has this word; gender from the articles
+#   the translator puts before it)
+ENWORD	baron	baron	m
+ENWORD	valet	vårlet	m
+ENWORD	traction engine	locomobile	f
+ENWORD	engine	locomobile	f
+ENWORD	gravel	graevîs	m
+ENWORD	terrace	terasse	f
+ENWORD	workman	ovrî	m
+ENWORD	workmen	ovrîs	mpl
+ENWORD	tray	platea	m
+ENWORD	alderman	scabén	m
+ENWORD	silence	silince	m
+ENWORD	henhouse	poli	m
+ENWORD	duct	ecdût	m
+ENWORD	goggles	berikes	fpl
+ENWORD	sack	saetch	m
+ENWORD	porch	posti	m
+ENWORD	loneliness	disseulance	f
+ENWORD	herdsman	hierdî	m
+ENWORD	esplanade	planeure	f
+ENWORD	nettle	ourteye	f
+ENWORD	ember	braijhe	f
+ENWORD	reed	cladjot	m
+ENWORD	tank	citere	f
+ENWORD	gazette	gazete	f
+ENWORD	scaffolding	hourdaedje	m
+ENWORD	trailer	tchår	m
+ENWORD	turnip	navea	m
+ENWORD	mast	mastea	m
+ENWORD	spy	espiyon	m
+ENWORD	creature	biesse	f
+ENWORD	penny-farthing	grand bi	m
