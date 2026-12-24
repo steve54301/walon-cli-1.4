@@ -203,7 +203,7 @@ dictionary at all), so treat Feller output as a guide, not an authority.
 - English lookup understands simple inflections (*eats*, *houses*, *cities*).
 - English glosses were translated from the book's French.
 - It will likely never do as well as the various AI models (Gemni, ChatGPT).  However those
-  require a login or API hook to use externally.  This is mostly for my learning and
+  require a login or API hook to use externally.  This is mostly for my learning/
   frustration and to promote an open source alternative.
 
 ## Building
